@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Application architecture
+
+- Use TanStack Start file routes for each public page, with shared book facts in `src/data/book.ts` and reusable presentation sections in `src/components/sections/`; this keeps the homepage and detail pages consistent without duplicating source content.

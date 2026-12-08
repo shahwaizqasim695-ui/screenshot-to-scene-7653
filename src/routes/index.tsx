@@ -1,23 +1,52 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { Hero } from "@/components/sections/Hero";
+import { BookIntro } from "@/components/sections/BookIntro";
+import { HowItWorks } from "@/components/sections/HowItWorks";
+import { GrowthJourney } from "@/components/sections/GrowthJourney";
+import { BookPreview } from "@/components/sections/BookPreview";
+import { ParentBenefits } from "@/components/sections/ParentBenefits";
+import { AuthorSection } from "@/components/sections/AuthorSection";
+import { MissionSection } from "@/components/sections/MissionSection";
+import { ParentGuide } from "@/components/sections/ParentGuide";
+import { FaqSection } from "@/components/sections/FaqSection";
+import { FinalCta } from "@/components/sections/FinalCta";
+import { pageHead } from "@/lib/seo";
 
-// The home route ships no og:image, so serve-time hosting can inject the
-// project's social preview (explicit og:image or latest screenshot).
+const description = "Discover The Seed Club by Summer Evans, a 365-day journey of affirmations, gratitude, and calming breaths for children ages 6–12 and their grown-ups.";
+
 export const Route = createFileRoute("/")({
-  component: Index,
+  component: HomePage,
+  head: () => ({
+    ...pageHead({ title: "The Seed Club | Planting Kindness, Courage & Calm — Summer Evans", description, path: "/" }),
+    scripts: [{
+      type: "application/ld+json",
+      children: JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "Book",
+        name: "The Seed Club: A Year of Planting Kindness, Courage and Calm",
+        author: { "@type": "Person", name: "Summer Evans" },
+        publisher: { "@type": "Organization", name: "Small Roots Press" },
+        isbn: "9780733426094",
+        description,
+      }),
+    }],
+  }),
 });
 
-// IMPORTANT: Replace this placeholder. See ./README.md for routing conventions.
-function Index() {
+function HomePage() {
   return (
-    <div
-      className="flex min-h-screen items-center justify-center"
-      style={{ backgroundColor: "#fcfbf8" }}
-    >
-      <img
-        data-lovable-blank-page-placeholder="REMOVE_THIS"
-        src="https://cdn.gpteng.co/blank-app-v1.svg"
-        alt="Your app will live here!"
-      />
-    </div>
+    <>
+      <Hero />
+      <BookIntro />
+      <HowItWorks />
+      <GrowthJourney />
+      <BookPreview />
+      <ParentBenefits />
+      <AuthorSection />
+      <MissionSection />
+      <ParentGuide />
+      <FaqSection />
+      <FinalCta />
+    </>
   );
 }

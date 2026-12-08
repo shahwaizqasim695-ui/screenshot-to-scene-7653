@@ -1,0 +1,19 @@
+export function ThemeIllustration({ part }: { part: number }) {
+  const common = { fill: "none", stroke: "var(--forest)", strokeWidth: 3, strokeLinecap: "round" as const, strokeLinejoin: "round" as const };
+  return (
+    <svg viewBox="0 0 120 96" className="h-24 w-full" aria-hidden="true">
+      {part === 1 && <><circle cx="86" cy="27" r="15" fill="var(--sunshine)" /><path d="M18 74C39 50 64 51 103 73" fill="var(--leaf-pale)" {...common} /><path d="M57 72V43M57 54C42 53 36 43 38 34C50 34 58 42 57 54ZM58 47C61 33 72 28 82 32C79 44 70 50 58 47Z" fill="var(--leaf)" {...common} /></>}
+      {part === 2 && <><path d="M60 77C48 65 23 50 25 32C27 15 49 15 60 31C71 15 93 15 95 32C97 50 72 65 60 77Z" fill="var(--peach)" {...common} /><path d="M60 27V12M41 19L34 9M79 19L86 9" {...common} /></>}
+      {part === 3 && <><path d="M20 76L52 29L69 50L82 34L105 76H20Z" fill="var(--sunshine-pale)" {...common} /><path d="M46 38L52 29L59 39" {...common} /><circle cx="92" cy="20" r="10" fill="var(--sunshine)" /></>}
+      {part === 4 && <><path d="M57 77V37M57 55C40 54 31 42 34 29C49 29 59 40 57 55ZM59 47C62 29 76 21 90 27C86 42 75 50 59 47Z" fill="var(--leaf)" {...common} /><path d="M30 77H88M23 20C23 20 34 14 42 18M85 65C85 65 96 60 102 64" {...common} /><circle cx="20" cy="20" r="4" fill="var(--sky)" /><circle cx="99" cy="14" r="5" fill="var(--sunshine)" /></>}
+      {part === 5 && <><path d="M59 81V22" {...common} /><path d="M59 36C36 37 24 25 25 12C46 10 58 20 59 36ZM60 29C63 12 78 6 92 12C88 27 77 34 60 29ZM58 55C40 57 29 48 29 38C44 35 56 42 58 55ZM61 51C65 37 79 32 91 38C86 51 76 56 61 51Z" fill="var(--leaf)" {...common} /><path d="M22 81H98" {...common} /><circle cx="17" cy="62" r="5" fill="var(--sky)" /></>}
+      {part === 6 && <><path d="M78 13C59 17 53 41 66 54C75 63 90 61 97 53C91 72 68 82 49 70C27 56 28 26 48 15C58 9 69 9 78 13Z" fill="var(--sky-pale)" {...common} /><path d="M22 25H34M28 19V31M91 23H99M95 19V27" {...common} /><path d="M25 81C44 70 73 72 96 80" {...common} /></>}
+      {part === 7 && <><path d="M25 28L64 14L89 42L52 58L25 28Z" fill="var(--sunshine)" {...common} /><path d="M52 58C48 69 68 66 63 78C60 85 48 81 46 88M64 14L52 58M25 28L89 42" {...common} /><path d="M19 17L14 10M96 24L105 20M95 60L104 67" stroke="var(--peach)" strokeWidth="4" strokeLinecap="round" /></>}
+      {part === 8 && <><path d="M39 77V45M81 77V45" {...common} /><path d="M39 53C23 52 17 42 19 32C33 32 41 40 39 53ZM40 44C43 31 54 26 64 30C61 42 52 47 40 44Z" fill="var(--peach)" {...common} /><path d="M81 53C65 52 59 42 61 32C75 32 83 40 81 53ZM82 44C85 31 96 26 106 30C103 42 94 47 82 44Z" fill="var(--leaf)" {...common} /><path d="M22 78H99M48 20C53 14 62 14 67 20" {...common} /></>}
+      {part === 9 && <><circle cx="60" cy="46" r="34" fill="var(--leaf-pale)" {...common} /><circle cx="60" cy="46" r="22" fill="var(--card)" {...common} /><circle cx="60" cy="46" r="9" fill="var(--sunshine)" {...common} /><path d="M60 46L88 18M81 18H88V25" {...common} /></>}
+      {part === 10 && <><path d="M31 52C15 52 10 38 20 29C25 24 32 24 38 27C42 12 62 9 71 23C88 17 103 29 99 42C97 49 90 52 80 52H31Z" fill="var(--sky-pale)" {...common} /><path d="M38 63L32 75M60 63L54 75M82 63L76 75" stroke="var(--sky)" strokeWidth="5" strokeLinecap="round" /><path d="M24 84C43 76 71 77 96 84" {...common} /></>}
+      {part === 11 && <><path d="M19 45L60 14L101 45V81H19V45Z" fill="var(--peach-pale)" {...common} /><path d="M44 81V57H76V81M13 48L60 12L107 48" {...common} /><path d="M60 47C54 39 43 35 44 28C45 20 56 21 60 27C64 21 75 20 76 28C77 35 66 39 60 47Z" fill="var(--peach)" /></>}
+      {part === 12 && <><path d="M29 41H91V81H29V41Z" fill="var(--sunshine-pale)" {...common} /><path d="M23 29H97V43H23V29ZM60 29V81" fill="var(--peach)" {...common} /><path d="M60 29C45 29 38 22 41 15C45 7 57 14 60 29ZM60 29C75 29 82 22 79 15C75 7 63 14 60 29Z" fill="var(--leaf)" {...common} /><path d="M18 84H102" {...common} /></>}
+    </svg>
+  );
+}
